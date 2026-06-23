@@ -1,0 +1,52 @@
+{
+    "Estilos":{
+        "Sertanejo" : {
+            "Artistas" : {
+                "Henrique e Juliano" :{
+                    "video" : "https://youtu.be/aR-V1qi_W_M?si=i78lEiyw8eEmbKm0",
+                    "sobre" : "henrique_e_juliano.txt"
+                },
+                "Luan Santana" : {
+                    "video" : "https://youtu.be/Vnoe19mSnfs?si=r0HBeSRLn2pTOKH0",
+                    "sobre" : "luan_santana.txt"
+                }
+            }
+        },
+        "Pagode" : {
+            "Artistas" : {
+                "Menos é Mais" :{
+                    "video" : "https://youtu.be/qPgwDlqdiD0?si=pKQWxuEUTMB9Lepj",
+                    "sobre" : "menos_e_mais.txt"
+                },
+                "Sorriso Maroto" : {
+                    "video" : "https://youtu.be/VbJhN-3AVl0?si=Zib8l_7nC7svuJbu",
+                    "sobre" : "sorriso_maroto.txt"
+                }
+            }
+        },
+        "R&B" : {
+            "Artistas" : {
+                "Destiny`s Child" :{
+                    "video" : "https://youtu.be/kklBRZHWfYg?si=yDnGu8IPX2OvoJAA",
+                    "sobre" : "destinys_child.txt"
+                },
+                "Chris Brown" : {
+                    "video" : "https://youtu.be/yn_6LC4loY8?si=nUFW8mucnKZMeAOs",
+                    "sobre" : "chris_brown.txt"
+                }
+            }
+        },
+        "Funk" : {
+            "Artistas" : {
+                "Livinho" :{
+                    "video" : "https://youtu.be/RKIRofEdbo0?si=yOUHIFDwlEBZxPsK",
+                    "sobre" : "livinho.txt"
+                },
+                "Joãozinho VT" : {
+                    "video" : "https://youtu.be/BqUY50Ik_KE?si=hTxZMRdysbuUPV_7",
+                    "sobre" : "joaozinho_vt.txt"
+                }
+            }
+        }
+    }
+}
